@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: yidisis-relay
+    runtime: node
+    plan: free
+    buildCommand: "echo sin dependencias"
+    startCommand: "node relay.js"

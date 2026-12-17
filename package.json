@@ -1,0 +1,8 @@
+{
+  "name": "yidisis-relay",
+  "version": "1.0.0",
+  "description": "Servidor de salas de Yidisis Chronicles",
+  "main": "relay.js",
+  "scripts": { "start": "node relay.js" },
+  "engines": { "node": ">=18" }
+}
